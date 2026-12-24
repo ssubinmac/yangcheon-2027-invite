@@ -1,0 +1,697 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>2027 신년기도회 초대장</title>
+  <meta name="description" content="2027년 1월 7일(목) 07:00 · 양천디지털미디어센터(양천구청 3층)" />
+  <meta name="theme-color" content="#fffdf9" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23566b3c'/%3E%3Ccircle cx='32' cy='32' r='9' fill='%23d9c2a9'/%3E%3C/svg%3E" />
+
+  <!-- Link preview (KakaoTalk / SMS / social) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="2027 신년기도회 초대장" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:title" content="2027 신년기도회 초대장" />
+  <meta property="og:description" content="2027년 1월 7일(목) 07:00 · 양천디지털미디어센터(양천구청 3층)" />
+  <meta property="og:url" content="https://ssubinmac.github.io/yangcheon-2027-invite/" />
+  <meta property="og:image" content="https://ssubinmac.github.io/yangcheon-2027-invite/hero.jpg" />
+  <meta property="og:image:width" content="1500" />
+  <meta property="og:image:height" content="987" />
+  <meta property="og:image:alt" content="2027 신년기도회 — 2027년 1월 7일(목) 07:00 양천디지털미디어센터(양천구청 3층)" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="2027 신년기도회 초대장" />
+  <meta name="twitter:description" content="2027년 1월 7일(목) 07:00 · 양천디지털미디어센터(양천구청 3층)" />
+  <meta name="twitter:image" content="https://ssubinmac.github.io/yangcheon-2027-invite/hero.jpg" />
+  <style>
+    /*
+     * 3 possible forms:
+     * 1. A linen-and-gold church bulletin folded beside a wooden pew (ivory, olive, antique bronze)
+     * 2. A morning window light cast across watercolor blush paper (warm cream, soft rose wash, sage)
+     * 3. A sleek civic event pass / digital kiosk screen (crisp white, blue, sharp grid)
+     * Chosen: #1 + #2 blended directly from the original PDF artwork — a warm blush-ivory
+     * keepsake prayer gathering invitation card framed in antique bronze lines with olive-sage
+     * ink accents, sitting over a soft blush-cream backdrop on wider screens.
+     */
+    :root {
+      --bg-outer: #f4ebe4;
+      --paper: #fffdf9;
+      --paper-soft: #faf4ee;
+      --olive: #566b3c;
+      --olive-deep: #3f502a;
+      --olive-tint: #eef2e7;
+      --gold: #b8936e;
+      --gold-soft: #d9c2a9;
+      --ink: #2c2824;
+      --ink-muted: #5d554d;
+      --line: #e4d7c9;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --shadow-card: 0 12px 36px rgba(92, 69, 46, 0.10);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg-outer);
+      color: var(--ink);
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    body {
+      min-height: 100vh;
+      padding-bottom: calc(28px + env(safe-area-inset-bottom));
+    }
+
+    .sheet {
+      width: 100%;
+      max-width: 480px;
+      margin: 0 auto;
+      background: var(--paper);
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+    }
+
+    @media (min-width: 540px) {
+      body {
+        padding: 28px 16px calc(36px + env(safe-area-inset-bottom));
+        background:
+          radial-gradient(circle at 15% 10%, rgba(235, 206, 193, 0.55), transparent 45%),
+          radial-gradient(circle at 85% 25%, rgba(210, 222, 196, 0.45), transparent 42%),
+          var(--bg-outer);
+      }
+      .sheet {
+        border-radius: 22px;
+        border: 1px solid rgba(184, 147, 110, 0.25);
+      }
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      background: #f8f1eb;
+      line-height: 0;
+    }
+
+    .hero img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .hero-fade {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 36px;
+      background: linear-gradient(to bottom, rgba(255, 253, 249, 0), var(--paper));
+      pointer-events: none;
+    }
+
+    /* Content container */
+    .content {
+      padding: 4px 20px 26px;
+    }
+
+    /* D-Day pill */
+    .dday-wrap {
+      display: flex;
+      justify-content: center;
+      margin: 4px 0 20px;
+    }
+
+    .dday-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 18px;
+      border-radius: 999px;
+      background: var(--olive-tint);
+      border: 1px solid rgba(86, 107, 60, 0.22);
+      color: var(--olive-deep);
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+
+    .dday-pill .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--gold);
+      flex: none;
+    }
+
+    /* Framed Greeting Card (echoing original PDF border) */
+    .greeting-frame {
+      position: relative;
+      padding: 32px 22px 28px;
+      background: var(--paper-soft);
+      border: 1px solid var(--gold-soft);
+      border-radius: 6px;
+      text-align: center;
+      margin-bottom: 22px;
+    }
+
+    .greeting-frame::before {
+      content: "";
+      position: absolute;
+      inset: 6px;
+      border: 1px solid rgba(184, 147, 110, 0.35);
+      border-radius: 3px;
+      pointer-events: none;
+    }
+
+    .corner {
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      border: 2px solid var(--gold);
+      pointer-events: none;
+    }
+    .corner.tl { top: -1px; left: -1px; border-right: 0; border-bottom: 0; border-top-left-radius: 4px; }
+    .corner.tr { top: -1px; right: -1px; border-left: 0; border-bottom: 0; border-top-right-radius: 4px; }
+    .corner.bl { bottom: -1px; left: -1px; border-right: 0; border-top: 0; border-bottom-left-radius: 4px; }
+    .corner.br { bottom: -1px; right: -1px; border-left: 0; border-top: 0; border-bottom-right-radius: 4px; }
+
+    .greeting-title {
+      margin: 0 0 10px;
+      font-family: "Hahmlet", Georgia, serif;
+      font-size: 24px;
+      font-weight: 600;
+      color: #a67c52;
+      letter-spacing: 0.04em;
+    }
+
+    .greeting-divider {
+      width: 56px;
+      height: 1px;
+      background: var(--gold-soft);
+      margin: 0 auto 20px;
+    }
+
+    .greeting-body {
+      margin: 0;
+      font-family: "Hahmlet", Georgia, serif;
+      font-size: 16px;
+      line-height: 1.95;
+      color: var(--ink);
+      word-break: keep-all;
+    }
+
+    .greeting-body strong {
+      font-weight: 700;
+      color: var(--olive-deep);
+    }
+
+    .greeting-date {
+      margin: 22px 0 10px;
+      font-family: "Hahmlet", Georgia, serif;
+      font-size: 15px;
+      color: var(--ink-muted);
+      letter-spacing: 0.08em;
+    }
+
+    .greeting-host {
+      margin: 0;
+      font-family: "Hahmlet", Georgia, serif;
+      font-size: 16px;
+      color: var(--ink);
+      letter-spacing: 0.02em;
+    }
+
+    .greeting-host .name {
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      padding-left: 0.22em;
+      color: var(--ink);
+    }
+
+    /* Section Headings */
+    .section {
+      margin-bottom: 24px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 12px;
+      font-family: "Hahmlet", Georgia, serif;
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--olive-deep);
+    }
+
+    .section-head::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--line);
+    }
+
+    /* Info Table */
+    .info-card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 4px 16px;
+    }
+
+    .info-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 13px 0;
+      border-bottom: 1px solid #f2eae1;
+    }
+
+    .info-row:last-child {
+      border-bottom: 0;
+    }
+
+    .info-badge {
+      flex: none;
+      width: 58px;
+      padding: 4px 0;
+      text-align: center;
+      border-radius: 999px;
+      background: var(--olive);
+      color: #fff;
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      margin-top: 1px;
+    }
+
+    .info-val {
+      flex: 1;
+      min-width: 0;
+      font-size: 15.5px;
+      color: var(--ink);
+      line-height: 1.5;
+      word-break: keep-all;
+    }
+
+    .info-sub {
+      display: block;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    /* Action Buttons */
+    .action-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      min-height: 48px;
+      padding: 10px 14px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--line);
+      background: #fff;
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 14.5px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+      background: var(--paper-soft);
+    }
+
+    .btn.primary {
+      background: var(--olive);
+      border-color: var(--olive);
+      color: #fff;
+    }
+
+    .btn.primary:active {
+      background: var(--olive-deep);
+    }
+
+    .btn.full {
+      grid-column: 1 / -1;
+    }
+
+    .btn svg {
+      width: 17px;
+      height: 17px;
+      flex: none;
+    }
+
+    /* Map Section */
+    .map-card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 14px;
+    }
+
+    .addr-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .addr-line {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .addr-text {
+      display: block;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--ink);
+      word-break: keep-all;
+      -webkit-user-select: text;
+      user-select: text;
+    }
+
+    .addr-hint {
+      display: block;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    .copy-btn {
+      flex: none;
+      min-height: 38px;
+      padding: 6px 12px;
+      border-radius: 9px;
+      border: 1px solid rgba(86, 107, 60, 0.28);
+      background: var(--olive-tint);
+      color: var(--olive-deep);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease, transform 0.12s ease;
+    }
+
+    .copy-btn:active {
+      transform: scale(0.97);
+    }
+
+    .copy-btn.done {
+      background: var(--olive);
+      border-color: var(--olive);
+      color: #fff;
+    }
+
+    .map-panel {
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid #ede2d6;
+      background: #faf5ef;
+    }
+
+    .map-panel img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .station-note {
+      margin: 12px 0 0;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      line-height: 1.55;
+      word-break: keep-all;
+    }
+
+    .station-note strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* Footer */
+    .footer {
+      border-top: 1px solid var(--line);
+      background: #fff;
+      padding: 18px 20px 20px;
+      text-align: center;
+    }
+
+    .footer img {
+      display: block;
+      width: 200px;
+      max-width: 72%;
+      height: auto;
+      margin: 0 auto;
+    }
+  </style>
+</head>
+<body>
+  <main class="sheet">
+    <header class="hero">
+      <img src="hero.jpg" alt="2027 신년기도회 — 2027년 1월 7일(목) 07:00 양천디지털미디어센터(양천구청 3층)" />
+      <div class="hero-fade" aria-hidden="true"></div>
+    </header>
+
+    <div class="content">
+      <div class="dday-wrap">
+        <div class="dday-pill" id="dday-pill">
+          <span class="dot" aria-hidden="true"></span>
+          <span id="dday-text">2027. 1. 7.(목) 오전 7:00</span>
+        </div>
+      </div>
+
+      <section class="greeting-frame" aria-label="초대 말씀">
+        <span class="corner tl" aria-hidden="true"></span>
+        <span class="corner tr" aria-hidden="true"></span>
+        <span class="corner bl" aria-hidden="true"></span>
+        <span class="corner br" aria-hidden="true"></span>
+
+        <h1 class="greeting-title">초대합니다.</h1>
+        <div class="greeting-divider" aria-hidden="true"></div>
+
+        <p class="greeting-body">
+          하나님의 사랑과 은총이 늘 충만하시기를 기원합니다.<br />
+          양천구민의 평안과 화합, 양천의 발전을 기원하기 위한<br />
+          <strong>‘2027 신년기도회’</strong>를 개최하고자 하오니<br />
+          바쁘시더라도 참석하시어 자리를 빛내 주시기 바랍니다.
+        </p>
+
+        <p class="greeting-date">2027. 1.</p>
+        <p class="greeting-host">
+          양천구 교구협의회장 <span class="name">현재국</span> 목사 올림
+        </p>
+      </section>
+
+      <section class="section" aria-label="행사 안내">
+        <h2 class="section-head">행사 안내</h2>
+
+        <div class="info-card">
+          <div class="info-row">
+            <span class="info-badge">일시</span>
+            <div class="info-val">
+              2027년 1월 7일(목) 07:00
+              <span class="info-sub">오전 7시 시작</span>
+            </div>
+          </div>
+          <div class="info-row">
+            <span class="info-badge">장소</span>
+            <div class="info-val">
+              양천디지털미디어센터
+              <span class="info-sub">양천구청 3층</span>
+            </div>
+          </div>
+          <div class="info-row">
+            <span class="info-badge">주최</span>
+            <div class="info-val">양천구 교구협의회</div>
+          </div>
+          <div class="info-row">
+            <span class="info-badge">문의</span>
+            <div class="info-val">
+              양천구 문화과
+              <span class="info-sub">02-2620-3404</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="action-grid">
+          <a class="btn primary" id="ics-link" download="2027-신년기도회.ics" href="#">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+              <line x1="16" y1="2" x2="16" y2="6"></line>
+              <line x1="8" y1="2" x2="8" y2="6"></line>
+              <line x1="3" y1="10" x2="21" y2="10"></line>
+            </svg>
+            일정 저장
+          </a>
+          <a class="btn" href="tel:02-2620-3404">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            전화 문의
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-label="찾아오시는 길">
+        <h2 class="section-head">찾아오시는 길</h2>
+
+        <div class="map-card">
+          <div class="addr-row">
+            <div class="addr-line">
+              <span class="addr-text">서울 양천구 목동동로 105 (신정동)</span>
+              <span class="addr-hint">길게 눌러 주소를 복사할 수 있어요</span>
+            </div>
+            <button type="button" class="copy-btn" id="copy-addr" data-addr="서울 양천구 목동동로 105 (신정동)" aria-label="주소 복사">주소 복사</button>
+          </div>
+
+          <div class="map-panel" id="panel-illus">
+            <img src="map-illustrated.jpg" alt="양천구청 주변 안내 약도 (2호선 양천구청역, 5호선 목동역·오목교역·신정역 인근)" />
+          </div>
+
+          <div class="action-grid">
+            <a class="btn" href="https://place.map.kakao.com/8426698">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              카카오맵
+            </a>
+            <a class="btn" href="https://maps.google.com/?cid=7176554716452054438&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+              </svg>
+              구글 지도
+            </a>
+          </div>
+
+          <p class="station-note">
+            <strong>주변 지하철</strong> 2호선 양천구청역 · 신정네거리역 / 5호선 목동역 · 오목교역 · 신정역<br />
+            양천구청 본관 3층 <strong>양천디지털미디어센터</strong>로 오시면 됩니다.
+          </p>
+        </div>
+      </section>
+    </div>
+
+    <footer class="footer">
+      <img src="yangcheon-logo.png" alt="살고싶은 도시 살기좋은 양천" />
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      // 1. D-Day badge (Asia/Seoul local date comparison)
+      function updateDday() {
+        var el = document.getElementById("dday-text");
+        if (!el) return;
+        var now = new Date();
+        var kstNow = new Date(now.toLocaleString("en-US", { timeZone: "Asia/Seoul" }));
+        var today = new Date(kstNow.getFullYear(), kstNow.getMonth(), kstNow.getDate());
+        var eventDay = new Date(2027, 0, 7);
+        var diffDays = Math.round((eventDay - today) / 86400000);
+        if (diffDays > 0) {
+          el.textContent = "D-" + diffDays + " · 2027. 1. 7.(목) 07:00";
+        } else if (diffDays === 0) {
+          el.textContent = "D-DAY · 오늘 오전 7:00 시작";
+        } else {
+          el.textContent = "2027. 1. 7.(목) 신년기도회";
+        }
+      }
+      updateDday();
+
+      // 2. Calendar .ics data URL
+      var icsLink = document.getElementById("ics-link");
+      if (icsLink) {
+        var ics = [
+          "BEGIN:VCALENDAR",
+          "VERSION:2.0",
+          "PRODID:-//Yangcheon//2027 New Year Prayer//KO",
+          "CALSCALE:GREGORIAN",
+          "METHOD:PUBLISH",
+          "BEGIN:VEVENT",
+          "UID:2027-newyear-prayer-yangcheon@invite",
+          "DTSTAMP:20261224T000000Z",
+          "DTSTART:20270106T220000Z",
+          "DTEND:20270106T233000Z",
+          "SUMMARY:2027 신년기도회",
+          "LOCATION:양천디지털미디어센터 (양천구청 3층), 서울 양천구 목동동로 105",
+          "DESCRIPTION:주최: 양천구 교구협의회\\n문의: 양천구 문화과 02-2620-3404",
+          "END:VEVENT",
+          "END:VCALENDAR"
+        ].join("\r\n");
+        icsLink.href = "data:text/calendar;charset=utf-8," + encodeURIComponent(ics);
+      }
+
+      // 3. Copy address button (Clipboard API with textarea fallback)
+      var copyBtn = document.getElementById("copy-addr");
+      if (copyBtn) {
+        var copyLabel = copyBtn.textContent;
+        var resetTimer = null;
+
+        var showCopied = function () {
+          copyBtn.textContent = "복사됨!";
+          copyBtn.classList.add("done");
+          clearTimeout(resetTimer);
+          resetTimer = setTimeout(function () {
+            copyBtn.textContent = copyLabel;
+            copyBtn.classList.remove("done");
+          }, 1800);
+        };
+
+        var fallbackCopy = function (text) {
+          var ta = document.createElement("textarea");
+          ta.value = text;
+          ta.setAttribute("readonly", "");
+          ta.style.position = "fixed";
+          ta.style.top = "-1000px";
+          ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.select();
+          ta.setSelectionRange(0, text.length);
+          var ok = false;
+          try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+          document.body.removeChild(ta);
+          if (ok) {
+            showCopied();
+          } else {
+            copyBtn.textContent = "복사 불가";
+            clearTimeout(resetTimer);
+            resetTimer = setTimeout(function () { copyBtn.textContent = copyLabel; }, 1800);
+          }
+        };
+
+        copyBtn.addEventListener("click", function () {
+          var text = copyBtn.getAttribute("data-addr") || "";
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(showCopied, function () { fallbackCopy(text); });
+          } else {
+            fallbackCopy(text);
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
